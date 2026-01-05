@@ -1,0 +1,7 @@
+{
+  "name": "Grove Cleaners - Premium Dry Cleaning & Laundry",
+  "description": "A modern, high-performance web application for Miami's premier eco-friendly dry cleaning and laundry service, featuring AI-powered support and booking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
